@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Shale">
-  <rect width="64" height="64" rx="14" fill="#26343d"/>
-  <path d="M12 21 32 12 52 21 32 30Z" fill="#78909c"/>
-  <path d="M12 31 32 22 52 31 32 40Z" fill="#546e7a"/>
-  <path d="M12 41 32 32 52 41 32 50Z" fill="#37474f"/>
-  <path d="M12 31 32 40V44L12 35ZM52 31 32 40V44L52 35Z" fill="#2d3b42" opacity=".55"/>
-  <path d="M12 21 32 30V34L12 25ZM52 21 32 30V34L52 25Z" fill="#455a64" opacity=".7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  
+  <path d="M 26 83 Q 32 80 38 83 L 56 92 Q 64 96 72 92 L 90 83 Q 96 80 102 83 L 104 84 Q 112 88 104 92 L 72 108 Q 64 112 56 108 L 24 92 Q 16 88 24 84 Z" fill="#5E47A3" />
+  
+  <path d="M 26 59 Q 32 56 38 59 L 56 68 Q 64 72 72 68 L 90 59 Q 96 56 102 59 L 104 60 Q 112 64 104 68 L 72 84 Q 64 88 56 84 L 24 68 Q 16 64 24 60 Z" fill="#9173DB" />
+  
+  <path d="M 56 20 Q 64 16 72 20 L 104 36 Q 112 40 104 44 L 72 60 Q 64 64 56 60 L 24 44 Q 16 40 24 36 Z" fill="#CFC0F5" />
 </svg>
