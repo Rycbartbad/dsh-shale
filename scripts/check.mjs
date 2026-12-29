@@ -36,13 +36,14 @@ for (const file of pkg.files) {
 
 for (const file of ['locale/en.json', 'locale/zh.json']) {
   const locale = JSON.parse(read(file));
-  assert.equal(locale.meta?.title, 'Shale');
+  assert.equal(locale.meta?.title, 'Shale 模式');
   assert.ok(locale.meta?.description?.includes('prompt/system-prompt.md'));
 }
 
 const patch = read('cordis.patch.yml');
 assert.match(patch, /^\s*- id: preset-shale$/m);
 assert.match(patch, /^\s*id: shale$/m);
+assert.match(patch, /^\s*name: Shale 模式$/m);
 assert.match(patch, /'dsh-shale\/persona-file\.mjs'/);
 assert.match(patch, /path: '\.\/prompt\/system-prompt\.md'/);
 

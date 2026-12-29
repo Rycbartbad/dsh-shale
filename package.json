@@ -1,7 +1,7 @@
 {
   "name": "dsh-shale",
   "version": "1.0.0",
-  "description": "为 DeepSeek Harness 添加独立的 Shale 智能体预设，使用自带的完整系统提示词与标准工具集。",
+  "description": "为 DeepSeek Harness 添加独立的 Shale 模式智能体预设，使用自带的完整系统提示词与标准工具集。",
   "license": "LicenseRef-MITNC-1.1",
   "type": "module",
   "repository": {

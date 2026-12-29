@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Shale",
-    "description": "添加独立的 Shale 智能体预设。新建会话时在模式中选择 Shale，即可使用随插件打包的 prompt/system-prompt.md 作为完整初始系统提示词，同时保留 DSH 标准工具集。可直接编辑 prompt/system-prompt.md 自定义提示词，保存后自动重新加载；停用插件后该模式不再出现。"
+    "title": "Shale 模式",
+    "description": "添加独立的 Shale 模式智能体预设。新建会话时在模式中选择 Shale 模式，即可使用随插件打包的 prompt/system-prompt.md 作为完整初始系统提示词，同时保留 DSH 标准工具集。可直接编辑 prompt/system-prompt.md 自定义提示词，保存后自动重新加载；停用插件后该模式不再出现。"
   }
 }

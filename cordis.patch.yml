@@ -1,12 +1,12 @@
-# Custom preset: Shale
+# Custom preset: Shale 模式
 # The persona prefix is the complete system prompt; the remaining rows clone the shipped standard preset.
 - insert:
     - id: preset-shale
       name: '@deepseek-ai/dsh-agent-preset'
       config:
         id: shale
-        name: Shale
-        description: 使用独立的 Shale 策略作为初始系统提示词。
+        name: Shale 模式
+        description: 使用 Shale 模式的独立提示词作为初始系统提示词。
         order: 6
         plugins:
           - id: persona
