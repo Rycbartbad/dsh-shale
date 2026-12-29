@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Shale 模式",
-    "description": "Adds a standalone Shale Mode agent preset. Choose Shale 模式 when starting a new session; it replaces the initial system prompt with the bundled prompt/system-prompt.md while keeping the standard DSH tools. Edit prompt/system-prompt.md to customize the prompt; saving reloads it automatically. Turning off the bundle removes this preset from the mode picker."
+    "title": "Shale",
+    "description": "Adds a standalone Shale agent preset. Choose Shale 模式 when starting a new session; it replaces the initial system prompt with the bundled prompt/system-prompt.md while keeping the standard DSH tools. Edit prompt/system-prompt.md to customize the prompt; saving reloads it automatically. Turning off the bundle removes this preset from the mode picker."
   }
 }

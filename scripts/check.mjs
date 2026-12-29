@@ -36,7 +36,7 @@ for (const file of pkg.files) {
 
 for (const file of ['locale/en.json', 'locale/zh.json']) {
   const locale = JSON.parse(read(file));
-  assert.equal(locale.meta?.title, 'Shale 模式');
+  assert.equal(locale.meta?.title, 'Shale');
   assert.ok(locale.meta?.description?.includes('prompt/system-prompt.md'));
 }
 
