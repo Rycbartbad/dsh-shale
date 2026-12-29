@@ -23,8 +23,7 @@
     "shale"
   ],
   "scripts": {
-    "check": "node scripts/check.mjs",
-    "prepack": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs"
   },
   "exports": {
     "./persona-file.mjs": "./persona-file.mjs",
