@@ -1,0 +1,50 @@
+{
+  "name": "dsh-shale",
+  "version": "1.0.0",
+  "description": "为 DeepSeek Harness 添加独立的 Shale 智能体预设，使用自带的完整系统提示词与标准工具集。",
+  "license": "LicenseRef-MITNC-1.1",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rycbartbad/dsh-shale.git"
+  },
+  "homepage": "https://github.com/Rycbartbad/dsh-shale#readme",
+  "bugs": {
+    "url": "https://github.com/Rycbartbad/dsh-shale/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "agent-preset",
+    "preset",
+    "shale"
+  ],
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "prepack": "node scripts/check.mjs"
+  },
+  "exports": {
+    "./persona-file.mjs": "./persona-file.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "persona-file.mjs",
+    "prompt/system-prompt.md",
+    "locale/*.json",
+    "assets/icon.svg",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
